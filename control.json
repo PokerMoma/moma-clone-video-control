@@ -1,11 +1,11 @@
 {
     "schema":  1,
-    "enabled":  false,
-    "latest_version":  "3.7.0",
-    "min_version":  "3.7.0",
+    "enabled":  true,
+    "latest_version":  "3.7.1",
+    "min_version":  "3.7.1",
     "download_url":  "https://raw.githubusercontent.com/PokerMoma/moma-clone-video-control/main/releases/moma-clone-video-3.7.0.zip",
     "sha256":  "07E9BAD1831615214B3E68875BDABB2EDE345029056672DFECD1D263896DC5C6",
     "release_notes":  "3.7.0：加入远程启用/停用与升级提示门禁。",
-    "message":  "作者暂时停用（控制测试）",
-    "updated_at":  "2026-12-19T12:17:11+08:00"
+    "message":  "测试：要求升级",
+    "updated_at":  "2026-12-19T12:17:18+08:00"
 }
