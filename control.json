@@ -6,6 +6,6 @@
     "download_url": "https://raw.githubusercontent.com/PokerMoma/moma-clone-video-control/main/releases/moma-clone-video-3.7.1.zip",
     "sha256": "D840B565C06D455C0531F218E3D4D72870671A1027EE414BCCC2C8F650095A55",
     "release_notes": "3.7.1：修正 WorkBuddy 路由——检测原生 ImageGen/VideoGen 与 LibTV MCP 均列给用户选，不默认只走 LibTV。",
-    "message": "发现新版 3.7.1，请升级后使用。",
-    "updated_at": "2026-12-19T12:35:13+08:00"
+    "message": "当前可使用。",
+    "updated_at": "2026-12-19T12:37:02+08:00"
 }
